@@ -2,6 +2,8 @@
 
 Krótki projekt do analizy i trenowania modeli komputerowego rozpoznawania rysunków (hand-drawn vs digital).
 
+Z góry przepraszam, że brakuje opisów do niektórych komórek z kodem, ale robiłam to zadanie trochę "na ostatnią chwilę" i nie wszystko wyszło tak jak powinno :(.
+
 ## Wymagania
 - Python 3.13
 - Git
